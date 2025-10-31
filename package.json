@@ -1,0 +1,14 @@
+{
+  "name": "calculadora-serverless",
+  "version": "1.0.0",
+  "description": "API Serverless para operaciones matemáticas básicas",
+  "main": "handler.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "serverless offline"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "serverless-offline": "^13.3.0"
+  }
+}
